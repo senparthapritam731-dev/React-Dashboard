@@ -1,0 +1,60 @@
+﻿export const INITIAL_METRICS_BY_RANGE = {
+  "7d": {
+    revenue: 14850,
+    revenueDelta: "+12.4%",
+    orders: 312,
+    ordersDelta: "+8.1%",
+    visitors: 6420,
+    visitorsDelta: "+15.3%",
+    conversion: "4.86%",
+    conversionDelta: "+0.6%",
+    series: [
+      { label: "Mon", value: 1820, target: 1650 },
+      { label: "Tue", value: 2140, target: 1800 },
+      { label: "Wed", value: 1960, target: 1900 },
+      { label: "Thu", value: 2450, target: 2050 },
+      { label: "Fri", value: 2390, target: 2150 },
+      { label: "Sat", value: 2190, target: 2000 },
+      { label: "Sun", value: 1900, target: 1850 },
+    ],
+  },
+  "30d": {
+    revenue: 58400,
+    revenueDelta: "+18.7%",
+    orders: 1248,
+    ordersDelta: "+11.2%",
+    visitors: 24890,
+    visitorsDelta: "+21.0%",
+    conversion: "5.01%",
+    conversionDelta: "+0.9%",
+    series: [
+      { label: "Wk 1", value: 12400, target: 11000 },
+      { label: "Wk 2", value: 14200, target: 12500 },
+      { label: "Wk 3", value: 15100, target: 13500 },
+      { label: "Wk 4", value: 16700, target: 14500 },
+    ],
+  },
+  "90d": {
+    revenue: 164200,
+    revenueDelta: "+24.5%",
+    orders: 3590,
+    ordersDelta: "+16.4%",
+    visitors: 71400,
+    visitorsDelta: "+27.8%",
+    conversion: "5.03%",
+    conversionDelta: "+1.1%",
+    series: [
+      { label: "Oct", value: 49200, target: 45000 },
+      { label: "Nov", value: 54600, target: 50000 },
+      { label: "Dec", value: 60400, target: 55000 },
+    ],
+  },
+};
+
+export const INITIAL_ACTIVITY = [
+  { id: "TXN-1042", customer: "Aarav Sharma", category: "Orders", amount: 2450, status: "Completed", date: "Today" },
+  { id: "TXN-1041", customer: "Priya Nair", category: "Subscriptions", amount: 1290, status: "Completed", date: "Today" },
+  { id: "TXN-1040", customer: "Rohan Das", category: "Orders", amount: 1840, status: "Pending", date: "Yesterday" },
+  { id: "TXN-1039", customer: "Meera Sen", category: "Support", amount: 650, status: "Completed", date: "Yesterday" },
+  { id: "TXN-1038", customer: "Vikram Roy", category: "Orders", amount: 3120, status: "Completed", date: "2 days ago" },
+];
