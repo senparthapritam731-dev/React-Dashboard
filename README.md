@@ -1,16 +1,29 @@
-# React + Vite
+# React Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React analytics and operations dashboard built with **Vite** featuring interactive time-range switching, KPI cards, a Revenue vs. Target comparison chart, live activity logging, search/category filtering, and `localStorage` persistence.
 
-Currently, two official plugins are available:
+## Live Demo & Repository
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Live Deployment:** [https://reactdashboard-beige-nine.vercel.app/](https://reactdashboard-beige-nine.vercel.app/)
+- **GitHub Repository:** [https://github.com/senparthapritam731-dev/React-Dashboard](https://github.com/senparthapritam731-dev/React-Dashboard)
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Time-Range Switching**: Switch between **Last 7 Days**, **Last 30 Days**, and **Last 90 Days** to update KPI metrics and chart series dynamically.
+- **KPI Summary Cards**: Displays **Total Revenue** (including newly logged records), **Completed Orders**, **Active Visitors**, and **Conversion Rate** with trend badges.
+- **Revenue vs. Target Chart**: Custom SVG bar comparison showing actual performance against target benchmarks across each period.
+- **Live Activity Logger & Filters**: Add new records (`Orders`, `Subscriptions`, `Support`), search by ID or customer, filter by category, or reset data back to defaults.
+- **Persistent Storage**: Automatically saves selected time range and activity records to browser `localStorage` (`dashboard_range` and `dashboard_activity`).
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+src/
+├── components/
+│   ├── KpiCard.jsx
+│   └── PerformanceChart.jsx
+├── data/
+│   └── dashboardData.js
+├── App.jsx
+├── index.css
+└── main.jsx
